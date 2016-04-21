@@ -9,6 +9,7 @@
 * Export Template as Presets
 * Export Template as Project
 * Export Template as Sounds
+* Export MasterChannel
 
 ## Machine Actions
 
