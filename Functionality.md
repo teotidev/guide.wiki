@@ -9,6 +9,7 @@
 * Export Template as Presets
 * Export Template as Sounds
 * Export Template as Effects
+* Export Template as PatternSet
 * Export Template Master
 * Export Template Sequencer
 
@@ -16,8 +17,9 @@
 
 * Rename Machine
 * Remove Machine
-* Export Machine as Preset
-* export Machine as Effect
+* Export Machine Preset
+* Export Machine Effect
+* Export Machine PatternSet
 * Export Machine as Sound
 
 
@@ -29,7 +31,7 @@
 * Create Machine from Preset
 * Create Machine form Sound
 * Create Machine from Template
-
+* Import pattern from PatternSet
 
 
 
