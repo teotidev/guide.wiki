@@ -7,18 +7,17 @@
 * Import Caustic
 * Export Target As... .caustic
 * Export Template as Presets
-* Export Template as Project
 * Export Template as Sounds
-* Export MasterChannel
+* Export Template as Effects
+* Export Template Master
+* Export Template Sequencer
 
 ## Machine Actions
 
 * Rename Machine
 * Remove Machine
-* Export Machine PatchChannel
-* export Machine MixerChannel
-* export Machine EffectChannel
-* export Machine TrackChannel
+* Export Machine as Preset
+* export Machine as Effect
 * Export Machine as Sound
 
 
@@ -29,8 +28,7 @@
 * Create Empty Machine
 * Create Machine from Preset
 * Create Machine form Sound
-* Create Machine from Project
-* Create Machine from .caustic file
+* Create Machine from Template
 
 
 
