@@ -2,10 +2,17 @@
 
 ## File Actions
 
-* New Template
-* Load Template
-* Import Caustic
-* Export Target As... .caustic
+Template
+
+* New Template (empty)
+  * ICLibraryModel.newTemplate()
+* New Template (from .caustic)
+  * ICLibraryModel.newTemplate(causticFile)
+* Load Template (ctpl) 
+  * ICLibraryModel.loadTemplate(templateFile)
+
+Export
+* Export As.. .caustic
 * Export Template as Presets
 * Export Template as Sounds
 * Export Template as Effects
