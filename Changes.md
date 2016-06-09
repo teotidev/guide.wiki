@@ -1,11 +1,12 @@
 
+## 0.9.11 [Unreleased]
 
-## 0.9.10 
+## 0.9.10 [06-09-2016]
 
 - Added range and null checks for two bugs with loading song files. I cannot reproduce the bugs at this time.
 - Added `General/UI` preference **Autocollapse main navigation**.
 
-## 0.9.9
+## 0.9.9 [06-09-2016]
 
 - Took out Import/.cpack as this functionality is not ready to be used.
 - Added missing action icons.
