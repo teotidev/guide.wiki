@@ -1,6 +1,8 @@
 
 ## 0.9.11 [Unreleased]
 
+- Added `Export/as Modular DSP` navigation item and screen.
+- Added `Path/Library` preference **General export directory for Modular DSP quick export**.
 - FIXED Machine meta is not correctly checking selected machine with restart.
 
 ## 0.9.10 [06-09-2016]
