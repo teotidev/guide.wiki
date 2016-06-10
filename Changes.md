@@ -3,7 +3,7 @@
 ## 0.9.11 [06-10-2016]
 
 - FIXED Sound audition/importing was restoring default preset. All saved sounds should still have correct values.
-- Initial support for Modular DSP chains export/import.
+- Added Initial support for Modular DSP chains export/import.
 - Added `Export/as Modular DSP` navigation item and screen.
 - Added `Path/Library` preference **General export directory for Modular DSP quick export**.
 - FIXED Machine meta is not correctly checking selected machine with restart.
