@@ -1,5 +1,6 @@
+## 0.9.12 [UNRELEASED]
 
-## 0.9.11 [Unreleased]
+## 0.9.11 [06-10-2016]
 
 - FIXED Sound audition/importing was restoring default preset. All saved sounds should still have correct values.
 - Initial support for Modular DSP chains export/import.
