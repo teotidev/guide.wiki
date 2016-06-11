@@ -1,5 +1,14 @@
 ## 0.9.12 [UNRELEASED]
 
+- Changed - **New from caustic** - back to find the file, then name the template.
+- FIXED No prompt when saving a caustic file with the same name (overwrite without prompting).
+- Added Settings path location to Settings screen title.
+- Added `Paths/General` preference **Use Machine type as Sound parent directory**
+- Added `Paths/General` preference **Use Machine type as Preset parent directory**
+- FIXED Saving multiple files overwrites machines with same name.
+- Added **Export as Sounds** overwrite warning, if any Sound exist, a dialog asks to overwrite or cancel. 
+- Added **Export as Presets** overwrite warning, if any Presets exist, a dialog asks to overwrite or cancel. 
+
 ## 0.9.11 [06-10-2016]
 
 - FIXED Sound audition/importing was restoring default preset. All saved sounds should still have correct values.
