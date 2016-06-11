@@ -1,4 +1,6 @@
-## 0.9.12 [UNRELEASED]
+## 0.9.13 [UNRELEASED]
+
+## 0.9.12 [06-11-2016]
 
 - Changed - **New from caustic** - back to find the file, then name the template.
 - FIXED No prompt when saving a caustic file with the same name (overwrite without prompting).
