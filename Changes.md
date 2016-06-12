@@ -1,5 +1,7 @@
 ## 0.9.13 [UNRELEASED]
 
+- Re-enabled **Effect Chain** import/export.
+
 ## 0.9.12 [06-11-2016]
 
 - Changed - **New from caustic** - back to find the file, then name the template.
