@@ -1,5 +1,11 @@
-## 0.9.13 [UNRELEASED]
+## 0.9.14 [UNRELEASED]
 
+## 0.9.13 [06-15-2016]
+
+- !!! **All app folders must be deleted and all library items deleted** as file format changed.
+- FIXED Bug import Modular DSP restores machine's default patches.
+- UI refactored to export lists, may contain some hidden bugs that need to be fixed.
+- UPDATED - SDK to AIR 21 and Feathers 3.0.
 - Re-enabled **Effect Chain** import/export.
 
 ## 0.9.12 [06-11-2016]
