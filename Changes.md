@@ -1,5 +1,7 @@
 ## 0.9.14 [UNRELEASED]
 
+- Changed - Removed all library item settings paths. Now the root **Library** path is configurable. So when exporting, you can move the **Library** base to a different directory then a child of **CausticGuide**.
+
 ## 0.9.13 [06-15-2016]
 
 - !!! **All app folders must be deleted and all library items deleted** as file format changed.
