@@ -1,5 +1,6 @@
 ## 0.9.14 [UNRELEASED]
 
+- Added - Browser BreadCrumb Library home button. (uses the current configured Library directory)
 - Changed - Removed all library item settings paths. Now the root **Library** path is configurable. So when exporting, you can move the **Library** base to a different directory then a child of **CausticGuide**.
 
 ## 0.9.13 [06-15-2016]
