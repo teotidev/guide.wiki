@@ -1,5 +1,6 @@
 ## 0.9.14 [UNRELEASED]
 
+- Changed - Save now saves Project AND Template in one go.
 - Added - Group library item type, replaces Modular DSP library item.
 - Improved - SDK file format stable.
 - Added - Current Template location/size to **Project Information** screen.
