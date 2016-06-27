@@ -1,5 +1,7 @@
 ## 0.9.14 [UNRELEASED]
 
+- Added - Group library item type, replaces Modular DSP library item.
+- Improved - SDK file format stable.
 - Added - Current Template location/size to **Project Information** screen.
 - Added - Browser BreadCrumb Library home button. (uses the current configured Library directory)
 - Changed - Removed all library item settings paths. Now the root **Library** path is configurable. So when exporting, you can move the **Library** base to a different directory then a child of **CausticGuide**.
