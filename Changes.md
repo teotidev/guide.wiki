@@ -1,5 +1,9 @@
-## 0.9.14 [UNRELEASED]
+## 0.9.15 [UNRELEASED]
 
+## 0.9.14 [06-27-2016]
+
+- File format for project and library items stable other than little bugs that may be found.
+- !!! **All app folders must be deleted and all library items deleted** as file format changed.
 - Changed - Save now saves Project AND Template in one go.
 - Added - Group library item type, replaces Modular DSP library item.
 - Improved - SDK file format stable.
