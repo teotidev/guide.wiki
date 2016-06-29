@@ -1,5 +1,8 @@
 ## 0.9.15 [UNRELEASED]
 
+- Fixed - EffectChain multi export file name/location resolution.
+- Added - EffectChain metadata editing for each chain in the multi export list.
+
 ## 0.9.14 [06-27-2016]
 
 - File format for project and library items stable other than little bugs that may be found.
