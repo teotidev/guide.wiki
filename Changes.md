@@ -1,7 +1,10 @@
-## 0.9.15 [UNRELEASED]
+## 0.9.16 [UNRELEASED]
 
-- Fixed - EffectChain multi export file name/location resolution.
-- Added - EffectChain metadata editing for each chain in the multi export list.
+## 0.9.15 [08-13-2016]
+
+- Remove all library items and projects, the file format is now frozen. It has been implemented in such a way as to allow future changes and backwards compatibility.
+- Base functionality implemented.
+- Effects, Master taken out for now.
 
 ## 0.9.14 [06-27-2016]
 
