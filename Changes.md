@@ -1,5 +1,7 @@
 ## 0.9.16 [UNRELEASED]
 
+- Fixed - Null Reference when adding a LibrarySound to Template.
+
 ## 0.9.15 [08-13-2016]
 
 - Remove all library items and projects, the file format is now frozen. It has been implemented in such a way as to allow future changes and backwards compatibility.
