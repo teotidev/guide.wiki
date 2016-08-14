@@ -1,4 +1,6 @@
-## 0.9.16 [UNRELEASED]
+## 0.9.17 [UNRELEASED]
+
+## 0.9.16-BETA [08-14-2016]
 
 - App officially in beta state.
 - Added - .caustic file metadata pane in New from .caustic file dialog.
