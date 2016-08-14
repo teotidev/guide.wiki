@@ -1,6 +1,7 @@
 ## 0.9.16 [UNRELEASED]
 
-- Fixed - Null Reference when adding a LibrarySound to Template.
+- Fixed - Export Sound dialog empty background.
+- Fixed - Null Reference when adding a Sound to Template.
 
 ## 0.9.15 [08-13-2016]
 
