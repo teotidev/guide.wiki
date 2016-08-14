@@ -1,5 +1,6 @@
 ## 0.9.16 [UNRELEASED]
 
+- App officially in beta state.
 - Added - .caustic file metadata pane in New from .caustic file dialog.
 - Added - Sound metadata pane in create Sound file dialog.
 - Fixed - Export Sound dialog empty background.
