@@ -1,7 +1,11 @@
 ## 0.9.16 [UNRELEASED]
 
+- Added - .caustic file metadata pane in New from .caustic file dialog.
+- Added - Sound metadata pane in create Sound file dialog.
 - Fixed - Export Sound dialog empty background.
 - Fixed - Null Reference when adding a Sound to Template.
+- Added - Finished graphic icons app wide.
+- Fixed - Footer button state validation in export as screens.
 
 ## 0.9.15 [08-13-2016]
 
