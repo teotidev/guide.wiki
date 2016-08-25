@@ -1,5 +1,7 @@
 ## 0.9.17 [UNRELEASED]
 
+- Caustic Guide officially supports 3.2 beta and also means `.caustic` files saved from now on cannot be opened in 3.1.
+
 ## 0.9.16-BETA [08-14-2016]
 
 - App officially in beta state.
