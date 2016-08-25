@@ -1,5 +1,6 @@
 ## 0.9.17 [UNRELEASED]
 
+- FIXED - Import from caustic; file overwrite happens after, creating template
 - Caustic Guide officially supports 3.2 beta and also means `.caustic` files saved from now on cannot be opened in 3.1.
 
 ## 0.9.16-BETA [08-14-2016]
