@@ -1,5 +1,8 @@
-## 0.9.17 [UNRELEASED]
+## 0.9.18 [UNRELEASED]
 
+## 0.9.17-BETA [08-26-2016]
+
+- Parity with Caustic Remix 0.7.0.
 - FIXED - Import from caustic; file overwrite happens after, creating template
 - Caustic Guide officially supports 3.2 beta and also means `.caustic` files saved from now on cannot be opened in 3.1.
 
