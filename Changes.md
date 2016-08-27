@@ -1,7 +1,7 @@
-## 0.9.19 [UNRELEASED]
+## 0.9.19-BETA [UNRELEASED]
 
 
-## 0.9.18 [08-27-2016]
+## 0.9.18-BETA [08-27-2016]
 
 - Fixed - Remove the ModularDSP directory creation.
 - Fixed - Vocoder is not exporting as Sound.
