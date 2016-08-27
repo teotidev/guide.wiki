@@ -1,5 +1,6 @@
 ## 0.9.18 [UNRELEASED]
 
+- Fixed - Remove the ModularDSP directory creation.
 - Fixed - Vocoder is not exporting as Sound.
 - Fixed - PCMSynth restoring samples out of bounds range error, Rej used to have 60 samples limit, I upped it to 128.
 - Fixed - Effect import, Importing a Sound would not set the correct imported values for the Machine's effect inserts.
