@@ -1,5 +1,6 @@
 ## 0.9.18 [UNRELEASED]
 
+- Fixed Effect import, Importing a Sound would not set the correct imported values for the Machine's effect inserts.
 - Added - Tap logo, Forum Support will open a browser and take you to the apps support forum.
 
 ## 0.9.17-BETA [08-26-2016]
