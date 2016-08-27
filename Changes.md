@@ -1,5 +1,7 @@
 ## 0.9.18 [UNRELEASED]
 
+- Added - Tap logo, Forum Support will open a browser and take you to the apps support forum.
+
 ## 0.9.17-BETA [08-26-2016]
 
 - Parity with Caustic Remix 0.7.0.
