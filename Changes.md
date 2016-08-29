@@ -1,5 +1,8 @@
 ## 0.9.19-BETA [UNRELEASED]
 
+- Added - Dialog/UI/Show file dialog scrollbar application setting.
+- Added - FileDialog - sort by default, name, time (asc/desc).
+- Added - FileDialog List/Grid layout toggle button.
 
 ## 0.9.18-BETA [08-27-2016]
 
