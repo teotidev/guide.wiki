@@ -1,5 +1,6 @@
 ## 0.9.20-BETA [UNRELEASED]
 
+- Fixed - Sometimes export items would not get exported with Groups, Sounds, Presets.
 - Added - Meta preview button for +Group import.
 - Fixed - Regression in double tap FileBrowser to drill into directory.
 
