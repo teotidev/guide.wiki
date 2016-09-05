@@ -1,5 +1,6 @@
 ## 0.9.20-BETA [UNRELEASED]
 
+- Added - Meta preview button for +Group import.
 - Fixed - Regression in double tap FileBrowser to drill into directory.
 
 ## 0.9.19-BETA [08-29-2016]
