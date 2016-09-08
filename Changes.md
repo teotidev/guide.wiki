@@ -1,4 +1,6 @@
-## 0.9.20-BETA [UNRELEASED]
+## 0.9.21-BETA [UNRELEASED]
+
+## 0.9.20-BETA [09-08-2016]
 
 - Fixed - Sometimes export items would not get exported with Groups, Sounds, Presets.
 - Added - Meta preview button for +Group import.
