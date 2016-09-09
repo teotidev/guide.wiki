@@ -1,5 +1,7 @@
 ## 0.9.21-BETA [UNRELEASED]
 
+- Removed - Template > Save as action.
+- Fixed - Initial directory location of file browser empty.
 - Added Template/Scene preview screen. Eventually this will be an edit/export Scene screen.
 
 ## 0.9.20-BETA [09-08-2016]
