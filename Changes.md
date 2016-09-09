@@ -1,5 +1,7 @@
 ## 0.9.21-BETA [UNRELEASED]
 
+- Added Template/Scene preview screen. Eventually this will be an edit/export Scene screen.
+
 ## 0.9.20-BETA [09-08-2016]
 
 - Fixed - Sometimes export items would not get exported with Groups, Sounds, Presets.
