@@ -1,6 +1,6 @@
 ## 0.9.21-BETA [UNRELEASED]
 
-- Added - New Setting General > UI > Iconize navigation drawer
+- Added - New Setting General > UI > Iconize navigation drawer.
 - Removed - Template > Save as action.
 - Fixed - Initial directory location of file browser empty.
 - Added Template/Scene preview screen. Eventually this will be an edit/export Scene screen.
