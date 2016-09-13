@@ -1,5 +1,6 @@
 ## 0.9.21-BETA [UNRELEASED]
 
+- Added - New Setting General > UI > Application screen scale.
 - Added - New Setting General > UI > Iconize navigation drawer.
 - Removed - Template > Save as action.
 - Fixed - Initial directory location of file browser empty.
