@@ -1,5 +1,7 @@
 ## 0.9.22-BETA [UNRELEASED]
 
+- Fixed - Massive performance increase of disk writing operations, save, load, export, import.
+- Fixed - Initial install UI starts with navigation open, Template Edit screen.
 - Added - Meta preview button to Load Template file browser.
 
 ## 0.9.21-BETA [09-13-2016]
