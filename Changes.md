@@ -1,4 +1,6 @@
-## 0.9.22-BETA [UNRELEASED]
+## 0.9.23-BETA [UNRELEASED]
+
+## 0.9.22-BETA [09-14-2016]
 
 - Fixed - Massive performance increase of disk writing operations, save, load, export, import.
 - Fixed - Initial install UI starts with navigation open, Template Edit screen.
