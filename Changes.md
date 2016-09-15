@@ -1,5 +1,8 @@
 ## 0.9.23-BETA [UNRELEASED]
 
+- Updated App expiration.
+- Fixed - Possible error when stopping sequencer with dequeued and play clip.
+
 ## 0.9.22-BETA [09-14-2016]
 
 - Fixed - Massive performance increase of disk writing operations, save, load, export, import.
