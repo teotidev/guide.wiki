@@ -1,6 +1,6 @@
-## 0.9.23-BETA [UNRELEASED]
+## 0.9.24-BETA [UNRELEASED]
 
-## 0.9.24-BETA [09-14-2016]
+## 0.9.23-BETA [09-14-2016]
 
 - Updated App expiration.
 
