@@ -1,7 +1,8 @@
 ## 0.9.23-BETA [UNRELEASED]
 
+## 0.9.24-BETA [09-14-2016]
+
 - Updated App expiration.
-- Fixed - Possible error when stopping sequencer with dequeued and play clip.
 
 ## 0.9.22-BETA [09-14-2016]
 
