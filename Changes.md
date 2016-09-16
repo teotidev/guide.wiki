@@ -1,5 +1,7 @@
 ## 0.9.24-BETA [UNRELEASED]
 
+- Fixed - Import as sound core track name assignment.
+
 ## 0.9.23-BETA [09-14-2016]
 
 - Updated App expiration.
