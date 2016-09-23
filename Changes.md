@@ -1,5 +1,7 @@
 ## 0.9.25-BETA [UNRELEASED]
 
+- Added - Kill app after OK or Cancel selection of a Crash Dialog.
+
 ## 0.9.24-BETA [09-23-2016]
 
 - Changed - FILE FORMATS, Uninstall, 0.9.24 or greater is not compatible with earlier files.
