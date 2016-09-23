@@ -1,5 +1,6 @@
-## 0.9.24-BETA [UNRELEASED]
+## 0.9.24-BETA [09-23-2016]
 
+- Changed - FILE FORMATS, Uninstall, 0.9.24 or greater is not compatible with earlier files.
 - Fixed - Import as sound core track name assignment.
 
 ## 0.9.23-BETA [09-14-2016]
