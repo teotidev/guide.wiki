@@ -1,5 +1,6 @@
 ## 0.9.25-BETA [UNRELEASED]
 
+- Fixed - Type coercion during export as Group, was actually the last Template not disposed correctly.
 - Added - Kill app after OK or Cancel selection of a Crash Dialog.
 
 ## 0.9.24-BETA [09-23-2016]
