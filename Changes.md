@@ -1,5 +1,6 @@
 ## 0.9.25-BETA [UNRELEASED]
 
+- Added - FileDialog - Preview widget for .caustic songs when creating from .caustic files.
 - Fixed - .temp directory in .metadata directory for Project was not getting emptied at app startup.
 - Fixed - Type coercion during export as Group, was actually the last Template not disposed correctly.
 - Added - Kill app after OK or Cancel selection of a Crash Dialog.
