@@ -1,5 +1,7 @@
 ## 0.9.25-BETA [UNRELEASED]
 
+## 0.9.25-BETA [90-25-2016]
+
 - Added - FileDialog  - Import .caustic metadata preview improvements, machines used list.
 - Added - FileDialog - Preview widget for .caustic songs when creating from .caustic files.
 - Fixed - .temp directory in .metadata directory for Project was not getting emptied at app startup.
