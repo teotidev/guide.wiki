@@ -1,6 +1,7 @@
 ## 0.9.26-BETA [UNRELEASED]
 
-- Fixed FileDialog - null pointer when selecting a parent directory while playing a .caustic file.
+- Fixed - FileDialog - Missive performance increase and memory saving with browsing directories.
+- Fixed - FileDialog - null pointer when selecting a parent directory while playing a .caustic file.
 
 ## 0.9.25-BETA [90-25-2016]
 
