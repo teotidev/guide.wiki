@@ -1,4 +1,6 @@
-## 0.9.26-BETA [UNRELEASED]
+## 0.9.27-BETA [UNRELEASED]
+
+## 0.9.26-BETA [90-30-2016]
 
 - Added - SettingsDialog - DoubleTap to reset setting, global reset with Refresh button, top right.
 - Fixed - FileDialog - Sort by time was not correct, added icons for sort types.
