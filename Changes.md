@@ -1,4 +1,6 @@
-## 0.9.27-BETA [UNRELEASED]
+## 0.9.28-BETA [UNRELEASED]
+
+## 0.9.27-BETA [10-10-2016]
 
 - Fixed - FileDialog - new from .caustic, delay was due to loading full preview rack, disabled temporarily until timing fixed.
 
