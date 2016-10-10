@@ -1,5 +1,7 @@
 ## 0.9.27-BETA [UNRELEASED]
 
+- Fixed - FileDialog - new from .caustic, delay was due to loading full preview rack, disabled temporarily until timing fixed.
+
 ## 0.9.26-BETA [90-30-2016]
 
 - Added - SettingsDialog - DoubleTap to reset setting, global reset with Refresh button, top right.
