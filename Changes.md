@@ -1,4 +1,8 @@
-## 0.9.28-BETA [UNRELEASED]
+## 0.9.29-BETA [UNRELEASED]
+
+## 0.9.28-BETA [10-17-2016]
+
+- Updated expire to 11-01-2016
 
 ## 0.9.27-BETA [10-10-2016]
 
