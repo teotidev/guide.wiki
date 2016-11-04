@@ -1,5 +1,10 @@
-## 0.9.29-BETA [UNRELEASED]
+## 1.0.0-RC2 [UNRELEASED]
 
+## 1.0.0-RC1 [11-04-2016]
+
+- Other - Small tweaks for a stable Release Candidate.
+- Fixed - UI improvements and unified action button placements.
+- Fixed - Many small bugs with export, machine names.
 - Fixed - Export as Sounds default metadata.
 - Removed - Library metadata category until further notice.
 - Added - AboutDialog Help Documentation url.
