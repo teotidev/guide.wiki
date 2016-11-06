@@ -1,5 +1,9 @@
 ## 1.0.0-RC2 [UNRELEASED]
 
+- Added - Home/Information - New, Load project actions to footer.
+- Added - Template/Edit - Default template actions with no template loaded to footer.
+- Fixed - No active Template - footer item enabled.
+
 ## 1.0.0-RC1 [11-04-2016]
 
 - Other - Small tweaks for a stable Release Candidate.
