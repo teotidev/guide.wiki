@@ -1,5 +1,6 @@
 ## 1.0.0-RC2 [UNRELEASED]
 
+- Fixed - FileDialog - Portrait view needs detail(when viewing meta pane) on top.
 - Added - Home/Information - New, Load project actions to footer.
 - Added - Template/Edit - Default template actions with no template loaded to footer.
 - Fixed - No active Template - footer item enabled.
