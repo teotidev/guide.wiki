@@ -1,4 +1,6 @@
-## 1.0.0-RC2 [UNRELEASED]
+## 1.0.0-RC3 [UNRELEASED]
+
+## 1.0.0-RC2 [11-15-2016]
 
 - Fixed - FileDialog - Portrait view needs detail(when viewing meta pane) on top.
 - Added - Home/Information - New, Load project actions to footer.
