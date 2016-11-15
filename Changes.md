@@ -1,4 +1,8 @@
-## 1.0.0-RC3 [UNRELEASED]
+## 1.0.1-RC3 [UNRELEASED]
+
+## 1.0.1-RC2 [11-15-2016]
+
+- Fixed - Key startup.
 
 ## 1.0.0-RC2 [11-15-2016]
 
