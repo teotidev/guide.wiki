@@ -1,4 +1,8 @@
-## 1.0.1-RC3 [UNRELEASED]
+## 1.0.1-RC4 [UNRELEASED]
+
+## 1.0.1-RC3 [01-14-2017]
+
+- Back into new framework, could be bugs.
 
 ## 1.0.1-RC2 [11-15-2016]
 
