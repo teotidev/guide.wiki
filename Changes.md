@@ -1,5 +1,8 @@
-## 1.0.4-BETA [UNRELEASED]
+## 1.0.5-BETA [UNRELEASED]
 
+## 1.0.4-BETA [01-29-2017]
+
+- Added - Export Group as. (custom location)
 - Added - Allow left drawer dock in Portrait when drawer iconized.
 - Fixed - Import Sound/Group - Beatbox has UID for preset name when exported to .caustic
 - Fixed - SawSynth not restoring in Sound/Group.
