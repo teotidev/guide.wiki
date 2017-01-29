@@ -1,17 +1,17 @@
-## 0.9.33-BETA [UNRELEASED]
+## 1.0.4-BETA [UNRELEASED]
 
 - Fixed - SawSynth not restoring in Sound/Group.
-- Moved versioning back to 0.9 BETA
+- Moved versioning back to BETA, thought Caustic 3 was going to be released 2 months ago when starting RC.
 
-## 1.0.1-RC3 [01-14-2017]
+## 1.0.3-RC3 [01-14-2017]
 
 - Back into new framework, could be bugs.
 
-## 1.0.1-RC2 [11-15-2016]
+## 1.0.2-RC2 [11-15-2016]
 
 - Fixed - Key startup.
 
-## 1.0.0-RC2 [11-15-2016]
+## 1.0.1-RC2 [11-15-2016]
 
 - Fixed - FileDialog - Portrait view needs detail(when viewing meta pane) on top.
 - Added - Home/Information - New, Load project actions to footer.
