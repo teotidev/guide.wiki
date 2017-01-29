@@ -1,4 +1,7 @@
-## 1.0.1-RC4 [UNRELEASED]
+## 0.9.33-BETA [UNRELEASED]
+
+- Fixed - SawSynth not restoring in Sound/Group.
+- Moved versioning back to 0.9 BETA
 
 ## 1.0.1-RC3 [01-14-2017]
 
