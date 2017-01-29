@@ -1,5 +1,7 @@
 ## 1.0.4-BETA [UNRELEASED]
 
+- Added - Allow left drawer dock in Portrait when drawer iconized.
+- Fixed - Import Sound/Group - Beatbox has UID for preset name when exported to .caustic
 - Fixed - SawSynth not restoring in Sound/Group.
 - Moved versioning back to BETA, thought Caustic 3 was going to be released 2 months ago when starting RC.
 
