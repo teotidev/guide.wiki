@@ -1,5 +1,7 @@
 ## 1.0.5-BETA [UNRELEASED]
 
+- Fixed - Bug where viewing meta of a Group and going back a directory crashed.
+
 ## 1.0.4-BETA [01-29-2017]
 
 - Added - Export Group as. (custom location)
