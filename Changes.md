@@ -1,4 +1,6 @@
-## 1.0.5-BETA [UNRELEASED]
+## 1.0.6-BETA [UNRELEASED]
+
+## 1.0.5-BETA [01-05-2017]
 
 - Fixed - Piano Roll import/export.
 - Fixed - Song/Pattern automation import/export.
