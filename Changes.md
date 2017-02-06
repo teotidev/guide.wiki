@@ -1,4 +1,8 @@
-## 1.0.6-BETA [UNRELEASED]
+## 1.0.7-BETA [UNRELEASED]
+
+## 1.0.6-BETA [02-06-2017]
+
+- Fixed - Piano roll, song automation, pattern automation. Checked on a very complex 14 Sound Group import/ext.
 
 ## 1.0.5-BETA [02-05-2017]
 
