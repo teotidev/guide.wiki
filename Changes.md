@@ -1,4 +1,13 @@
-## 1.0.7-BETA [UNRELEASED]
+## 1.0.8-BETA [UNRELEASED]
+
+## 1.0.7-BETA [02-07-2017]
+
+- Added - "Caustic" footer action button in Template edit for quick access to .caustic file export actions.
+- Added - Select All/None to import sound dialog.
+- Fixed - Import Sound dialog, gives all options for export.
+- Changed - Removed the Project menu, for now Guide does not need to Create/Load projects.
+- Fixed - BeatBox mute groups were not getting exported.
+- Fixed - Group bounds check on Groups to large for insert index + number of group sounds.
 
 ## 1.0.6-BETA [02-06-2017]
 
