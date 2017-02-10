@@ -1,4 +1,6 @@
-## 1.0.8-BETA [UNRELEASED]
+## 1.0.9-RC2 [UNRELEASED]
+
+## 1.0.8-RC1 [02-10-2017]
 
 - Fixed - Browser layout with import .caustic and meta data panes, landscape/portrait.
 - Fixed - Remove all Callouts and replace with center popup.
