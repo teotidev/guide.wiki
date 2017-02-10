@@ -1,5 +1,11 @@
 ## 1.0.8-BETA [UNRELEASED]
 
+- Fixed - Browser layout with import .caustic and meta data panes, landscape/portrait.
+- Fixed - Remove all Callouts and replace with center popup.
+- Fixed Lose not Loose.
+- Fixed Remove double tap from all file operations in browser.
+- Fixed - Groups with Modulars now maintain MachineInput relationships.
+
 ## 1.0.7-BETA [02-07-2017]
 
 - Added - "Caustic" footer action button in Template edit for quick access to .caustic file export actions.
