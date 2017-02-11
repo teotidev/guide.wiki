@@ -2,6 +2,9 @@
 
 ## 1.0.9-RC2 [02-11-2017]
 
+- Export .caustic from Template edit is not honoring tag metadata.
+- Changed - Import group wait time from 2 seconds to 0.5 seconds.
+- Added - Import Group - Import Options Dialog.
 - Added - Group Export - auto check deps and list deps in list item.
 
 ## 1.0.8-RC1 [02-10-2017]
