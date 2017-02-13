@@ -1,4 +1,11 @@
-## 1.0.10-RC3 [UNRELEASED]
+## 1.0.11-RC4 [UNRELEASED]
+
+## 1.0.10-RC3 [02-13-2017]
+
+- Fixed - Add wake lock.
+- Fixed - +Group is not visible in portrait mode.
+- Fixed - Effect insert bypass was not restored.
+- Fixed - Delay controls, mode etc.
 
 ## 1.0.9-RC2 [02-11-2017]
 
