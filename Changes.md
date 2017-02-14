@@ -2,7 +2,7 @@
 
 ## 1.0.11-RC3 [02-14-2017]
 
-- Updated expire data.
+- Updated expire date.
 
 ## 1.0.10-RC3 [02-13-2017]
 
