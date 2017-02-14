@@ -1,5 +1,9 @@
 ## 1.0.11-RC4 [UNRELEASED]
 
+## 1.0.11-RC3 [02-14-2017]
+
+- Updated expire data.
+
 ## 1.0.10-RC3 [02-13-2017]
 
 - Fixed - Add wake lock.
