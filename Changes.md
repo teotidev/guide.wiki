@@ -2,6 +2,7 @@
 
 ## 1.0.12-RC4 [02-14-2017]
 
+- Fixed - Sound, Group metadata view is not clearing out when selectedFile changes or is null.
 - Added - Tag Meta Check when exporting .caustic to library and absolute location.
 - Removed - Export as .caustic Screen.
 - Added - FileDialog - Long Press list item for Create directory, Rename file and Delete file/directory actions.
