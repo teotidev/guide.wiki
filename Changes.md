@@ -1,5 +1,10 @@
 ## 1.0.11-RC4 [UNRELEASED]
 
+- Added - Tag Meta Check when exporting .caustic to library and absolute location.
+- Removed - Export as .caustic Screen.
+- Added - FileDialog - Long Press list item for Create directory, Rename file and Delete file/directory actions.
+- Fixed - FileDialog tap on directory was not registering correctly.
+
 ## 1.0.11-RC3 [02-14-2017]
 
 - Updated expire date.
