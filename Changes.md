@@ -1,4 +1,6 @@
-## 1.0.11-RC4 [UNRELEASED]
+## 1.0.13-RC5 [UNRELEASED]
+
+## 1.0.12-RC4 [02-14-2017]
 
 - Added - Tag Meta Check when exporting .caustic to library and absolute location.
 - Removed - Export as .caustic Screen.
