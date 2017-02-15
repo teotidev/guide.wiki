@@ -1,4 +1,8 @@
-## 1.0.13-RC5 [UNRELEASED]
+## 1.0.14-RC6 [UNRELEASED]
+
+## 1.0.13-RC5 [02-15-2017]
+
+- Fixed - Bug with Group/Template saving uids, results in incorrect MachineInput source assignment.
 
 ## 1.0.12-RC4 [02-14-2017]
 
