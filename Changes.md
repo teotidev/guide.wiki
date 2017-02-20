@@ -1,4 +1,14 @@
-## 1.0.14-RC6 [UNRELEASED]
+## 1.0.15-RC7 [UNRELEASED]
+
+## 1.0.14-RC6 [02-20-2017]
+
+- Fixed - Caustic file metadata view shows full .caustic file information again.
+- Fixed - Caustic player - style, skin, arranger entry background.
+- Added - Long Press in Template Edit for machine slots, add actions for empty slot, edit/export actions for machine slot.
+- Fixed - Better handle Error 2030 EOF for invalid Template files (startup/load Template).
+- Fixed - Project preference load corrupt data and crash.
+- Fixed - Possible bad config data at startup.
+- Fixed - portrait spelling.
 
 ## 1.0.13-RC5 [02-15-2017]
 
