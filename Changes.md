@@ -1,5 +1,10 @@
 ## 1.0.15-RC7 [UNRELEASED]
 
+- Improved - Sound/Group meta view title and Sound list layout.
+- Improved - Sound export dialog has vendor, url and auto sizes with scroll.
+- Fixed - Preset name save in imported library items to exported .caustic file. One exception is the Modular, it is not currently possible.
+- Removed - Wake lock setting.
+
 ## 1.0.14-RC6 [02-20-2017]
 
 - Fixed - Caustic file metadata view shows full .caustic file information again.
