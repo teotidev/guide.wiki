@@ -1,5 +1,9 @@
 ## 1.0.15-RC7 [UNRELEASED]
 
+- Improved - Loading Template, Group, Sound meta pane remembers visible state.
+- Fixed - Audition Sound would play existing notes in pattern A1 and the audition scale.
+- Improved - UI for Template, Group, Sound metadata preview unified and more robust.
+- Fixed - All Template, Group and Sound information is saved in metadata for quick lookup.
 - Improved - Sound/Group meta view title and Sound list layout.
 - Improved - Sound export dialog has vendor, url and auto sizes with scroll.
 - Fixed - Preset name save in imported library items to exported .caustic file. One exception is the Modular, it is not currently possible.
