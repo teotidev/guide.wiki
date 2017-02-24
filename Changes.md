@@ -1,4 +1,6 @@
-## 1.0.15-RC7 [UNRELEASED]
+## 1.0.16-RC8 [UNRELEASED]
+
+## 1.0.15-RC7 [02-24-2017]
 
 - Improved - Loading Template, Group, Sound meta pane remembers visible state.
 - Fixed - Audition Sound would play existing notes in pattern A1 and the audition scale.
