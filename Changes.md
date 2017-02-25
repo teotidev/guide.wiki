@@ -1,5 +1,8 @@
 ## 1.0.16-RC8 [UNRELEASED]
 
+- Fixed - If Creator and Vendor are the same, only Creator is used during text display and .caustic export.
+- Fixed - Null pointer FileDialog getting Sound/Preset.
+
 ## 1.0.15-RC7 [02-24-2017]
 
 - Improved - Loading Template, Group, Sound meta pane remembers visible state.
