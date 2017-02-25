@@ -1,5 +1,6 @@
 ## 1.0.16-RC8 [UNRELEASED]
 
+- Added - Create popup keyboard for machine audition.
 - Fixed - If Creator and Vendor are the same, only Creator is used during text display and .caustic export.
 - Fixed - Null pointer FileDialog getting Sound/Preset.
 
