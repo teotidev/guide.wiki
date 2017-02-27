@@ -1,4 +1,6 @@
-## 1.0.16-RC8 [UNRELEASED]
+## 1.0.20 [UNRELEASED] [Play]
+
+## 1.0.16-RC8 [02-27-2017]
 
 - Fixed - Compressor sidechain value in Group/Sound import automatically adjusts index offset.
 - Fixed - Home > Information screen, removed project information.
