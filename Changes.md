@@ -1,5 +1,7 @@
 ## 1.0.16-RC8 [UNRELEASED]
 
+- Fixed - Drag V Scrollbar FileDialog using Setting > Dialog > UI > Show File dialog scroll bar.
+- Added - FileDialog Directory Favorites category, left star shows list, right hallow star adds/removes directory.
 - Added - Create popup keyboard for machine audition.
 - Fixed - If Creator and Vendor are the same, only Creator is used during text display and .caustic export.
 - Fixed - Null pointer FileDialog getting Sound/Preset.
