@@ -1,5 +1,6 @@
 ## 1.0.16-RC8 [UNRELEASED]
 
+- Fixed - Compressor sidechain value in Group/Sound import automatically adjusts index offset.
 - Fixed - Home > Information screen, removed project information.
 - Added - Attribution popup for Template, Group and Sound import. Will show if creator OR vendor are different. If Meta pane open on import, popup is not shown, for obvious reasons. :)
 - Fixed - Drag V Scrollbar FileDialog using Setting > Dialog > UI > Show File dialog scroll bar.
