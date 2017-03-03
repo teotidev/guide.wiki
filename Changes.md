@@ -1,4 +1,13 @@
-## 1.0.20 [UNRELEASED] [Play]
+## 1.0.23 [UNRELEASED]
+
+## 1.0.22 [03-03-2017]
+
+- Fixed FileDialog - Save as not enabling OK for directory selection on init.
+- Fixed - Various null pointer UI bugs.
+
+## 1.0.21 [02-27-2017] [Play]
+
+- Released
 
 ## 1.0.16-RC8 [02-27-2017]
 
