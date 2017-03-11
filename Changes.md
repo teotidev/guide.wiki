@@ -1,5 +1,8 @@
 ## 1.0.23 [UNRELEASED]
 
+- Fixed - UI bugs.
+- Added - Audition screen with Machine, Mixer, Master volume and vu meters, machine effects editor.
+
 ## 1.0.22 [03-03-2017]
 
 - Fixed FileDialog - Save as not enabling OK for directory selection on init.
