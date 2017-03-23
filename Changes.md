@@ -1,4 +1,10 @@
-## 1.0.23 [UNRELEASED]
+## 1.0.25 [UNRELEASED]
+
+## 1.0.24 [03-23-2017]
+
+- Update Key.
+
+## 1.0.23 []
 
 - Fixed - UI bugs.
 - Added - Audition screen with Machine, Mixer, Master volume and vu meters, machine effects editor.
