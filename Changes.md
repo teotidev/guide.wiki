@@ -1,5 +1,7 @@
 ## 1.0.25 [UNRELEASED]
 
+- Fixed - Creating machine from preset was not restoring it's patch values for use in other apps.
+
 ## 1.0.24 [03-23-2017]
 
 - Update Key.
