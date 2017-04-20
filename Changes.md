@@ -1,4 +1,4 @@
-## 1.0.25 [UNRELEASED]
+## 1.0.26 [UNRELEASED]
 
 ## 1.0.25 [04-20-2017] [Internal]
 
