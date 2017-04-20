@@ -1,5 +1,9 @@
 ## 1.0.25 [UNRELEASED]
 
+## 1.0.25 [04-20-2017] [Internal]
+
+- Updated key.
+- Changed - File format for up coming app (does not affect existing library items).
 - Fixed - Creating machine from preset was not restoring it's patch values for use in other apps.
 
 ## 1.0.24 [03-23-2017]
