@@ -1,5 +1,9 @@
 ## 1.0.26 [UNRELEASED]
 
+## 1.0.26 [04-27-2017] [Internal]
+
+- Code inline with Remix 0.9.6 (updated core).
+
 ## 1.0.25 [04-20-2017] [Internal]
 
 - Updated key.
