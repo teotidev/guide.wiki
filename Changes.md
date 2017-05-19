@@ -1,4 +1,8 @@
-## 1.0.26 [UNRELEASED]
+## 1.0.28 [UNRELEASED]
+
+## 1.0.27 [05-19-2017]
+
+- Code/Library inline with LGB/Remix.
 
 ## 1.0.26 [04-27-2017] [Internal]
 
