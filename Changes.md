@@ -1,4 +1,5 @@
-## 1.0.29 [UNRELEASED]
+## 1.1.0 [10-26-2017] [Beta Internal]
+- Updated for LilToneMatrix.
 
 ## 1.0.28 [06-14-2017] [Internal]
 - Update Key.
